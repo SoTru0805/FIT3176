@@ -1,0 +1,23 @@
+
+# macOS / editor
+.DS_Store
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Mongo volumes (if any)
+db/
+configdb/
+
+# Neo4j runtime data
+neo4j/databases/
+neo4j/transactions/
+neo4j/logs/
+
+# Cassandra runtime data
+cassandra/data/
+cassandra/commitlog/
+cassandra/saved_caches/
