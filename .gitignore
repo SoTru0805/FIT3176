@@ -21,3 +21,7 @@ neo4j/logs/
 cassandra/data/
 cassandra/commitlog/
 cassandra/saved_caches/
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
