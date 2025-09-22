@@ -1,0 +1,142 @@
+[
+    {
+        "year": 2008,
+        "fn_in_care": 660,
+        "fn_rate": 3.45,
+        "non_fn_in_care": 4396,
+        "non_fn_rate": 0.38,
+        "fn_exited_care": 472,
+        "fn_returned_to_care": 103,
+        "fn_returned_rate": 21.8
+    },
+    {
+        "year": 2009,
+        "fn_in_care": 734,
+        "fn_rate": 3.77,
+        "non_fn_in_care": 4549,
+        "non_fn_rate": 0.38,
+        "fn_exited_care": 504,
+        "fn_returned_to_care": 98,
+        "fn_returned_rate": 19.4
+    },
+    {
+        "year": 2010,
+        "fn_in_care": 816,
+        "fn_rate": 3.69,
+        "non_fn_in_care": 4553,
+        "non_fn_rate": 0.38,
+        "fn_exited_care": 536,
+        "fn_returned_to_care": 132,
+        "fn_returned_rate": 24.6
+    },
+    {
+        "year": 2011,
+        "fn_in_care": 877,
+        "fn_rate": 3.95,
+        "non_fn_in_care": 4701,
+        "non_fn_rate": 0.39,
+        "fn_exited_care": 500,
+        "fn_returned_to_care": 125,
+        "fn_returned_rate": 25.0
+    },
+    {
+        "year": 2012,
+        "fn_in_care": 1028,
+        "fn_rate": 4.60,
+        "non_fn_in_care": 5106,
+        "non_fn_rate": 0.42,
+        "fn_exited_care": 540,
+        "fn_returned_to_care": 129,
+        "fn_returned_rate": 23.9
+    },
+    {
+        "year": 2013,
+        "fn_in_care": 922,
+        "fn_rate": 4.08,
+        "non_fn_in_care": 5412,
+        "non_fn_rate": 0.43,
+        "fn_exited_care": 597,
+        "fn_returned_to_care": 153,
+        "fn_returned_rate": 25.6
+    },
+    {
+        "year": 2014,
+        "fn_in_care": 1308,
+        "fn_rate": 5.71,
+        "non_fn_in_care": 6393,
+        "non_fn_rate": 0.50,
+        "fn_exited_care": 647,
+        "fn_returned_to_care": 172,
+        "fn_returned_rate": 26.6
+    },
+    {
+        "year": 2015,
+        "fn_in_care": 1511,
+        "fn_rate": 6.52,
+        "non_fn_in_care": 7049,
+        "non_fn_rate": 0.54,
+        "fn_exited_care": 698,
+        "fn_returned_to_care": 194,
+        "fn_returned_rate": 27.8
+    },
+    {
+        "year": 2016,
+        "fn_in_care": 1876,
+        "fn_rate": 7.99,
+        "non_fn_in_care": 7821,
+        "non_fn_rate": 0.59,
+        "fn_exited_care": 789,
+        "fn_returned_to_care": 220,
+        "fn_returned_rate": 27.9
+    },
+    {
+        "year": 2017,
+        "fn_in_care": 2091,
+        "fn_rate": 8.83,
+        "non_fn_in_care": 8212,
+        "non_fn_rate": 0.60,
+        "fn_exited_care": 700,
+        "fn_returned_to_care": 151,
+        "fn_returned_rate": 21.6
+    },
+    {
+        "year": 2018,
+        "fn_in_care": 1975,
+        "fn_rate": 8.25,
+        "non_fn_in_care": 5979,
+        "non_fn_rate": 0.43,
+        "fn_exited_care": 716,
+        "fn_returned_to_care": 186,
+        "fn_returned_rate": 26.0
+    },
+    {
+        "year": 2019,
+        "fn_in_care": 2181,
+        "fn_rate": 9.00,
+        "non_fn_in_care": 6309,
+        "non_fn_rate": 0.45,
+        "fn_exited_care": 729,
+        "fn_returned_to_care": 222,
+        "fn_returned_rate": 30.5
+    },
+    {
+        "year": 2020,
+        "fn_in_care": 2450,
+        "fn_rate": 9.98,
+        "non_fn_in_care": 6645,
+        "non_fn_rate": 0.47,
+        "fn_exited_care": 746,
+        "fn_returned_to_care": 183,
+        "fn_returned_rate": 24.5
+    },
+    {
+        "year": 2021,
+        "fn_in_care": 2572,
+        "fn_rate": 10.30,
+        "non_fn_in_care": 6574,
+        "non_fn_rate": 0.67,
+        "fn_exited_care": 789,
+        "fn_returned_to_care": 194,
+        "fn_returned_rate": 24.6
+    }
+]
